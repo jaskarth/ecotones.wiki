@@ -1,0 +1,1 @@
+Welcome to the ecotones wiki! Here you can find information on all of the biomes and blocks added by this mod.
