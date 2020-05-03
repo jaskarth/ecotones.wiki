@@ -47,3 +47,23 @@ The Lush Forest is a biome characterized by it's large amount of Oak, Birch, and
 > Man, I love humidity. Only in video games though.
 
 At last, the Tropical Rainforest! This biome is filled with vegetation and is home to the iconic large Jungle tree. However, if you look at that screenshot you'll see that there is a lot less vegetation compared to the vanilla Jungle biome. I did this specifically so the biome wouldn't lag the hell out of peoples' computers, which is a big problem with the vanilla Jungle.
+
+# Rare Biomes
+
+## Flooded Savannah
+![](https://cdn.discordapp.com/attachments/688776607049187444/706543611352711288/2020-05-01_09.30.53.png)
+> Floods are actually not guaranteed.
+
+The Flooded Savannah is a rare biome that sometimes spawns in place of the Lush Savannah and Tropical Grassland. It has a much lower elevation compared to the other biomes and spawns many acacia trees. 
+
+## Woodland Thicket
+![](https://cdn.discordapp.com/attachments/688776607049187444/706543608827740331/2020-05-02_21.00.58.png)
+> pls dont sue me coderbot
+
+Woodland Thickets are dry forests filled with large oak trees. They're also filled with a lot of shrubs! ...like every other biome. This biome has hilly and clearing variants. They occasionally spawn instead of the Dry Forest. Woodland Thickets were greatly inspired from [Terrestria's Dense Woodlands](https://github.com/TerraformersMC/Terrestria/wiki/Dense-Woodlands) (it's practically a carbon copy). Credit to TerraformersMC for the original inspiration!
+
+## Palm Forest
+![](https://cdn.discordapp.com/attachments/688776607049187444/706543638385262593/2020-05-02_21.32.54.png)
+> mmmm, coconuts!
+
+Palm forests are teeming with oak, birch, jungle, and of course, palm trees. You can find lots of nourishing coconuts here, making it very good for starting out. They rarely spawn instead of the Lush Forest or Tropical Jungle.
