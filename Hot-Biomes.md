@@ -38,7 +38,7 @@ The Lush Savannah is the equivalent to the vanilla Savanna, but with bigger and 
 Dry Forests are hilly and sparse forests filled with Oak, Birch, and Acacia trees. Because of the heat, the trees are more sparse than in a usual forest.
 
 ## Lush Forest
---- PIC WIP ---
+![](https://cdn.discordapp.com/attachments/688776607049187444/741295607070851223/unknown.png)
 
 The Lush Forest is a biome characterized by it's large amount of Oak, Birch, and small Jungle trees. It's naturally hilly and has an almost neon green grass color.
 
@@ -58,12 +58,30 @@ The Flooded Savannah is a rare biome that sometimes spawns in place of the Lush 
 
 ## Woodland Thicket
 ![](https://cdn.discordapp.com/attachments/688776607049187444/706543608827740331/2020-05-02_21.00.58.png)
-> pls dont sue me coderbot
+> hi terrestria
 
-Woodland Thickets are dry forests filled with large oak trees. They're also filled with a lot of shrubs! ...like every other biome. This biome has hilly and clearing variants. They occasionally spawn instead of the Dry Forest. Woodland Thickets were greatly inspired from [Terrestria's Dense Woodlands](https://github.com/TerraformersMC/Terrestria/wiki/Dense-Woodlands) (it's practically a carbon copy). Credit to TerraformersMC for the original inspiration!
+Woodland Thickets are dry forests filled with large oak trees. They're also filled with a lot of shrubs! ...like every other biome. This biome has hilly and clearing variants. They occasionally spawn instead of the Dry Forest. Woodland Thickets were greatly inspired from [Terrestria's Dense Woodlands](https://github.com/TerraformersMC/Terrestria/wiki/Dense-Woodlands). Credit to TerraformersMC for the original inspiration!
 
 ## Palm Forest
 ![](https://cdn.discordapp.com/attachments/688776607049187444/706543638385262593/2020-05-02_21.32.54.png)
 > mmmm, coconuts!
 
 Palm forests are teeming with oak, birch, jungle, and of course, palm trees. You can find lots of nourishing coconuts here, making it very good for starting out. They rarely spawn instead of the Lush Forest or Tropical Jungle.
+
+## Dry Steppe
+![](https://cdn.discordapp.com/attachments/688776607049187444/741296103617724547/2020-07-28_18.20.18.png)
+> Rocks everywhere!
+
+This biome is a mosaic of sand and grass, filled with large boulders, small trees, and cacti. It's the perfect mashup of savanna and desert!
+
+## Dry Savanna
+![](https://cdn.discordapp.com/attachments/688776607049187444/741296105161228308/2020-07-28_18.23.03.png)
+> Like the last one, but calmer :>
+
+A re-imagining of the vanilla Savanna biome, the Dry Savanna is filled with shrubs and acacia trees. Occasionally, the Dry Savanna Thicket will generate, with many more trees.
+
+## Mangrove Swamp
+![](https://cdn.discordapp.com/attachments/688776607049187444/741296108738969647/2020-07-28_18.10.28.png)
+> I spent way too long on the tree gen here.
+
+The Mangrove Swamp is exactly what the name suggests, a swampy grove with a large amount of mangrove trees. These trees have a unique generation shape where they adapt to the surroundings and try to generate in a unique way every time. This is a great biome to get a large amount of wood!
