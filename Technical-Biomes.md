@@ -9,5 +9,5 @@ Beaches generate at the intersection of ocean and land, if you didn't already kn
 ![](https://cdn.discordapp.com/attachments/661297992292106240/733743342428487791/unknown.png)
 > Just look at them!
 
-#### Biome ID: `ecotones:beach`
+#### Biome ID: `ecotones:river`
 Ecotones' rivers generate much larger and deeper than vanilla Minecraft rivers, adding to the look and feel of the landscape. Follow one for an easy way to explore new biomes!
