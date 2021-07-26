@@ -30,11 +30,11 @@ Hot Springs are small biomes that have geysers and pine trees. They also have a 
 
 The blessed springs are like the hot springs, but with water blocks on the surface and double the geysers. The blessed springs also have another trick; they give you the regeneration effect whenever you're in the biome! It's also one of the safest biomes in the game, because no mobs spawn here. This biome is 10x rarer than the regular hot springs biome.
 
-# The Pits
+# Chasm
 ![](https://cdn.discordapp.com/attachments/546812532070023186/679376783916924938/2020-02-15_13.36.55.png)
 > Filled with bugs!
 
-The Pits are large open mines created by ancient civilizations. They have an increased amount of iron and coal ore, making this the perfect biome for getting iron.
+Chasms are large open mines created by ancient civilizations. They have an increased amount of iron and coal ore, making this the perfect biome for getting iron.
 
 # Green Spires
 ![](https://cdn.discordapp.com/attachments/546812532070023186/679370476832948224/2020-02-18_11.41.24.png)
